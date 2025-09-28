@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-bg text-text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .container {
+    @apply mx-auto px-5 max-w-6xl;
+  }
+  
+  .grid-cols-fluid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
